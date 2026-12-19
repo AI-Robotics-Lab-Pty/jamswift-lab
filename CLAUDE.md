@@ -26,9 +26,10 @@ GitHub organization: AI-Robotics-Lab-Pty
 
 ## Team responsibilities
 - Project Owner: JamSwiftDev.
-- ChatGPT: architecture, research, project management, GitHub issues and technical review.
+- ChatGPT: architecture, research, project management, drafts GitHub issues (the owner creates them) and technical review.
 - Claude Code: complex software implementation, debugging and integration.
 - Local AI agents: auxiliary coding, unit tests, documentation, log analysis and repetitive tasks.
+- An authorized master session (MASTER-01) may coordinate the four repositories from the parent workspace.
 
 ## Local-first strategy
 - Prefer local AI inference whenever practical.
@@ -44,9 +45,8 @@ GitHub organization: AI-Robotics-Lab-Pty
 - Use modular architecture and clear interfaces.
 - Follow Conventional Commits and Semantic Versioning.
 - Use Python type hints, pytest and Ruff.
-- Work on feature branches.
-- Never commit or push directly to main.
-- Never merge pull requests without owner approval.
+- Develop on main only.
+- The Project Owner performs all Git and GitHub write operations (commits, pushes, merges, branches, issues and pull requests).
 - Review existing files before modifying them.
 
 ## Security
@@ -59,14 +59,15 @@ GitHub organization: AI-Robotics-Lab-Pty
 - Robotics must remain entirely virtual for now.
 
 ## Current milestone
-Build the Robot Bridge and integrate local AI agents with ROS 2 and Webots.
+Validate the AI Core and Robot Bridge mock integration, then prepare the ROS 2 adapter with Webots.
 
 ## Known technical considerations
 - ROS 2 and Webots communication has been established.
 - The e-puck simulation has been tested.
 - Webots and ROS 2 controller versions require compatibility review.
 - Local AI models are already available.
-- Robot Bridge integration remains pending.
+- AI Core task routing and the Robot Bridge with a mock adapter are implemented; owner validation is pending.
+- The ROS 2 adapter and end-to-end AI to Webots motion are not implemented.
 
 ## Workflow
 1. Read the assigned GitHub issue.
@@ -74,7 +75,7 @@ Build the Robot Bridge and integrate local AI agents with ROS 2 and Webots.
 3. Propose an implementation plan.
 4. Delegate suitable tasks to local agents when available.
 5. Implement and test changes.
-6. Prepare a pull request.
+6. Prepare a checkpoint with a suggested commit message for the owner.
 7. Wait for owner approval.
 
 ## Philosophy
